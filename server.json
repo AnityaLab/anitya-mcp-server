@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.anityalab/anitya-mcp-server",
+  "title": "AnityaLab Deterministic Engineering & Security MCP Server",
+  "description": "Zero-dependency Python 3 stdlib MCP server for Docker Compose auditing, SARIF 2.1.0 validation/diffing, PCB impedance & IPC-2152, Solana/Anchor scanning (SOL-001..SOL-018), and AI-agent secret redaction.",
+  "version": "0.1.0",
+  "websiteUrl": "https://anityalab.github.io/anitya-tools/",
+  "repository": {
+    "url": "https://github.com/AnityaLab/anitya-mcp-server",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "anitya-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anitya-mcp"
+version = "0.1.0"
+description = "Zero-dependency deterministic MCP server for Docker Compose auditing, SARIF 2.1.0 gating, PCB impedance/IPC-2152, Solana/Anchor security scanning, and secret redaction."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Zhiyang Guo (AnityaLab)" }
+]
+keywords = ["mcp", "model-context-protocol", "docker-compose", "sarif", "pcb", "ipc-2152", "solana", "anchor", "security", "redactor"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://anityalab.github.io/anitya-tools/"
+Repository = "https://github.com/AnityaLab/anitya-mcp-server"
+Documentation = "https://anityalab.github.io/anitya-tools/"
+
+[project.scripts]
+anitya-mcp = "anitya_mcp_server.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["anitya_mcp_server*"]
