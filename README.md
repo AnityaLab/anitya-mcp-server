@@ -30,7 +30,7 @@ python3 -m anitya_mcp_server
 Or install locally as a CLI entrypoint:
 
 ```bash
-python3 -m pip install --no-build-isolation --no-deps -e .
+python3 -m pip install -e .
 anitya-mcp --version
 anitya-mcp
 ```
